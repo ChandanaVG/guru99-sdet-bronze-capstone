@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets / local configuration
+.env
+
+# Test output screenshots are intentionally committed in this project.
+# To ignore them instead, uncomment the next line:
+# outputs/screenshots/*
